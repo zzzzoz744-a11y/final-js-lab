@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JS Lab Assignment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>JavaScript Lab Assignment</h1>
+
+<!-- TAX -->
+<section>
+<h2>1. Tax Withholding Calculator</h2>
+
+<input type="number" id="income" placeholder="Annual Income">
+<button onclick="calculateTax()">Calculate</button>
+
+<p id="taxResult"></p>
+</section>
+
+<hr>
+
+<!-- POS -->
+<section>
+<h2>2. POS Inventory System</h2>
+
+<input type="text" id="productId" placeholder="Product ID">
+<input type="number" id="quantity" placeholder="Quantity">
+<button onclick="buyProduct()">Buy</button>
+
+<h3>Inventory</h3>
+<table border="1">
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Price</th>
+<th>Stock</th>
+</tr>
+</thead>
+<tbody id="productTable"></tbody>
+</table>
+</section>
+
+<hr>
+
+<!-- Currency -->
+<section>
+<h2>3. Currency Converter</h2>
+
+<input type="number" id="usd" placeholder="Price USD">
+<button onclick="convert()">Convert</button>
+
+<p id="currencyResult"></p>
+</section>
+
+<script src="tax.js"></script>
+<script src="pos.js"></script>
+<script src="currency.js"></script>
+
+</body>
+</html>
